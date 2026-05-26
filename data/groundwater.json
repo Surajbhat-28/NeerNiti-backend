@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "name": "Bengaluru",
+    "state": "Karnataka",
+    "level": 69.9,
+    "status": "critical",
+    "trend": "down",
+    "forecast_months": 4,
+    "history": [
+      { "month": "Aug", "level": 65.0 },
+      { "month": "Sep", "level": 66.2 },
+      { "month": "Oct", "level": 67.5 },
+      { "month": "Nov", "level": 68.0 },
+      { "month": "Dec", "level": 68.5 },
+      { "month": "Jan", "level": 69.1 },
+      { "month": "Feb", "level": 69.5 },
+      { "month": "Mar", "level": 69.7 },
+      { "month": "Apr", "level": 69.9 }
+    ],
+    "tips": [
+      "Official CGWB 2023 Assessment: Karnataka state extraction at 69.93%",
+      "Mandatory rainwater harvesting (RWH) implementation",
+      "Recharge lakes with treated wastewater"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Chennai",
+    "state": "Tamil Nadu",
+    "level": 74.0,
+    "status": "critical",
+    "trend": "down",
+    "forecast_months": 4,
+    "history": [
+      { "month": "Aug", "level": 70.0 },
+      { "month": "Sep", "level": 71.5 },
+      { "month": "Oct", "level": 72.2 },
+      { "month": "Nov", "level": 71.8 },
+      { "month": "Dec", "level": 72.0 },
+      { "month": "Jan", "level": 72.5 },
+      { "month": "Feb", "level": 73.0 },
+      { "month": "Mar", "level": 73.5 },
+      { "month": "Apr", "level": 74.0 }
+    ],
+    "tips": [
+      "Official CGWB 2023 Assessment: Tamil Nadu extraction at ~74%",
+      "Augment aquifer recharge using temple tanks",
+      "Increase reliance on desalination to spare groundwater"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Delhi",
+    "state": "Delhi",
+    "level": 98.1,
+    "status": "critical",
+    "trend": "down",
+    "forecast_months": 5,
+    "history": [
+      { "month": "Aug", "level": 95.0 },
+      { "month": "Sep", "level": 95.5 },
+      { "month": "Oct", "level": 96.0 },
+      { "month": "Nov", "level": 96.5 },
+      { "month": "Dec", "level": 97.0 },
+      { "month": "Jan", "level": 97.3 },
+      { "month": "Feb", "level": 97.6 },
+      { "month": "Mar", "level": 97.9 },
+      { "month": "Apr", "level": 98.1 }
+    ],
+    "tips": [
+      "Official CGWB 2023 Assessment: Delhi extraction at critical 98.1%",
+      "Rejuvenate Yamuna floodplains for natural recharge",
+      "Strict control over unauthorized borewells"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Jaipur",
+    "state": "Rajasthan",
+    "level": 151.0,
+    "status": "critical",
+    "trend": "down",
+    "forecast_months": 2,
+    "history": [
+      { "month": "Aug", "level": 145.0 },
+      { "month": "Sep", "level": 146.5 },
+      { "month": "Oct", "level": 147.2 },
+      { "month": "Nov", "level": 148.0 },
+      { "month": "Dec", "level": 149.1 },
+      { "month": "Jan", "level": 149.8 },
+      { "month": "Feb", "level": 150.3 },
+      { "month": "Mar", "level": 150.8 },
+      { "month": "Apr", "level": 151.0 }
+    ],
+    "tips": [
+      "Official CGWB 2023 Assessment: Rajasthan is Over-exploited at 151%",
+      "Adopt desert-appropriate crops to reduce irrigation demand",
+      "Revive traditional johads and step wells"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Pune",
+    "state": "Maharashtra",
+    "level": 47.7,
+    "status": "safe",
+    "trend": "stable",
+    "forecast_months": 15,
+    "history": [
+      { "month": "Aug", "level": 45.0 },
+      { "month": "Sep", "level": 45.5 },
+      { "month": "Oct", "level": 46.0 },
+      { "month": "Nov", "level": 46.2 },
+      { "month": "Dec", "level": 46.5 },
+      { "month": "Jan", "level": 46.9 },
+      { "month": "Feb", "level": 47.2 },
+      { "month": "Mar", "level": 47.5 },
+      { "month": "Apr", "level": 47.7 }
+    ],
+    "tips": [
+      "Official CGWB 2023 Assessment: Maharashtra extraction at safe 47.7%",
+      "Maintain health of Mula-Mutha river catchment",
+      "Adopt sustainable planning in newly incorporated villages"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Hyderabad",
+    "state": "Telangana",
+    "level": 41.6,
+    "status": "safe",
+    "trend": "stable",
+    "forecast_months": 18,
+    "history": [
+      { "month": "Aug", "level": 39.0 },
+      { "month": "Sep", "level": 39.5 },
+      { "month": "Oct", "level": 40.0 },
+      { "month": "Nov", "level": 40.2 },
+      { "month": "Dec", "level": 40.5 },
+      { "month": "Jan", "level": 40.8 },
+      { "month": "Feb", "level": 41.2 },
+      { "month": "Mar", "level": 41.4 },
+      { "month": "Apr", "level": 41.6 }
+    ],
+    "tips": [
+      "Official CGWB 2023 Assessment: Telangana extraction at safe 41.6%",
+      "Protect Hussain Sagar and Osmansagar lake catchments",
+      "Promote community-led recharge initiatives"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Ahmedabad",
+    "state": "Gujarat",
+    "level": 52.6,
+    "status": "low",
+    "trend": "down",
+    "forecast_months": 10,
+    "history": [
+      { "month": "Aug", "level": 50.0 },
+      { "month": "Sep", "level": 50.5 },
+      { "month": "Oct", "level": 51.0 },
+      { "month": "Nov", "level": 51.2 },
+      { "month": "Dec", "level": 51.5 },
+      { "month": "Jan", "level": 51.8 },
+      { "month": "Feb", "level": 52.1 },
+      { "month": "Mar", "level": 52.4 },
+      { "month": "Apr", "level": 52.6 }
+    ],
+    "tips": [
+      "Official CGWB 2023 Assessment: Gujarat extraction at 52.6%",
+      "Leverage Sabarmati riverfront for enhanced recharge",
+      "Create artificial recharge structures in expanding suburbs"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Lucknow",
+    "state": "Uttar Pradesh",
+    "level": 68.3,
+    "status": "low",
+    "trend": "stable",
+    "forecast_months": 20,
+    "history": [
+      { "month": "Aug", "level": 65.0 },
+      { "month": "Sep", "level": 65.5 },
+      { "month": "Oct", "level": 66.0 },
+      { "month": "Nov", "level": 66.5 },
+      { "month": "Dec", "level": 67.0 },
+      { "month": "Jan", "level": 67.5 },
+      { "month": "Feb", "level": 67.8 },
+      { "month": "Mar", "level": 68.1 },
+      { "month": "Apr", "level": 68.3 }
+    ],
+    "tips": [
+      "Official CGWB 2023 Assessment: UP extraction at 68.3%",
+      "Safeguard Gomti river floodplains from encroachment",
+      "Develop green belts to improve local percolation rates"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Bhopal",
+    "state": "Madhya Pradesh",
+    "level": 59.1,
+    "status": "safe",
+    "trend": "stable",
+    "forecast_months": 25,
+    "history": [
+      { "month": "Aug", "level": 55.0 },
+      { "month": "Sep", "level": 55.5 },
+      { "month": "Oct", "level": 56.0 },
+      { "month": "Nov", "level": 56.5 },
+      { "month": "Dec", "level": 57.0 },
+      { "month": "Jan", "level": 57.5 },
+      { "month": "Feb", "level": 58.0 },
+      { "month": "Mar", "level": 58.5 },
+      { "month": "Apr", "level": 59.1 }
+    ],
+    "tips": [
+      "Official CGWB 2023 Assessment: MP extraction at 59.1%",
+      "Continue protection of Upper Lake (Bhoj Wetland)",
+      "Encourage community participation in watershed management"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Kolkata",
+    "state": "West Bengal",
+    "level": 44.8,
+    "status": "safe",
+    "trend": "stable",
+    "forecast_months": 24,
+    "history": [
+      { "month": "Aug", "level": 40.0 },
+      { "month": "Sep", "level": 41.0 },
+      { "month": "Oct", "level": 41.5 },
+      { "month": "Nov", "level": 42.0 },
+      { "month": "Dec", "level": 42.5 },
+      { "month": "Jan", "level": 43.0 },
+      { "month": "Feb", "level": 43.5 },
+      { "month": "Mar", "level": 44.0 },
+      { "month": "Apr", "level": 44.8 }
+    ],
+    "tips": [
+      "Official CGWB 2023 Assessment: West Bengal extraction at 44.8%",
+      "Conserve East Kolkata Wetlands which act as natural sponges",
+      "Encourage use of surface water (Hooghly river) over groundwater"
+    ]
+  }
+]
